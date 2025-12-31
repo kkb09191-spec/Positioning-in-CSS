@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning</title>
+    <style>
+        div{
+            right: 30px;
+            border: 3px solid blue;
+        }
+
+        div.absolute{
+            left: 30px;
+            border: 3px solid red;
+            position: absolute;
+        }
+
+
+
+        div.relative{
+            left: 70px;
+            border: 3px solid yellow;
+            position:relative;
+        }
+
+        div.fixed{
+            right:20px;
+            top: 0;
+            border: 3px solid rgb(255, 0, 255);
+            position:fixed;
+            width: 300px;
+        }
+        
+        div.sticky{
+            left:20px;
+            top: 1px;
+            border: 3px solid rgb(255, 174, 0);
+            position:sticky;
+            width: 200px;
+        }
+        
+         
+
+    </style>
+</head>
+
+<body>
+    <h1>Positioning</h1>
+    <div>
+        Div with no position property..
+    </div>
+    <div class="sticky">
+        Div with sticky position property..
+    </div>
+    <div class="relative">
+        This div Element has position relative
+        <div class="absolute">
+            Absolute class div
+        </div>
+    </div>
+    <div class="fixed">
+        Div with fixed position property..
+    </div>
+</body>
+</html>
